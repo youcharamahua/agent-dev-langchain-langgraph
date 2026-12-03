@@ -7,3 +7,11 @@ __pycache__/
 *.bcf
 *.out
 *.run.xml
+
+/models/
+*.pdf
+*.tex
+*.cls
+*.md
+/ElegantPaper-LICENSE.txt
+/ch*/handout.*
